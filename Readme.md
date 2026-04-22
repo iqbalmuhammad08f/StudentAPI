@@ -38,8 +38,9 @@ Pastikan sudah terinstal:
 
 ```bash
 git clone https://github.com/username/StudentAPI.git
-cd StudentAPI
 ```
+Setelah clone, 
+di Visual Studio: double click file **`StudentAPI.sln`** yang ada di dalam folder `StudentAPI/StudentAPI/`.
 
 ### 3. Import Database
 
@@ -195,4 +196,4 @@ StudentAPI/
 
 ## Video Presentasi
 
-> Link video: [https://youtu.be/LINK_VIDEO_ANDA](https://youtu.be/LINK_VIDEO_ANDA)
+> Link video: https://youtu.be/GRxkQqSp8-8
